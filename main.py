@@ -9,6 +9,7 @@ Entry: variant v13r3, winner of the 16-variant pairwise tournament.
 Absolute judge panel R3 was SPLIT 1-1 (NVIDIA NIM LAYAK, Groq PERBAIKI
 on a disputed reading of the criteria) and the panel stopped under the
 stop rule, so this entry is technically ready but NOT panel-approved.
+Revised after panel R2: tab 22/23 verbs made procedural ("flagged").
 """
 
 import os
